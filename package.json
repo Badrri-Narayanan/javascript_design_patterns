@@ -1,0 +1,23 @@
+{
+  "name": "javascript-design-patterns",
+  "version": "1.0.0",
+  "description": "The 23 Gang of Four design patterns in JavaScript and TypeScript, each with a runnable demo and tests",
+  "type": "module",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo:js": "node JavaScript/src/app.js",
+    "demo:ts": "node TypeScript/src/app.ts",
+    "test:js": "node --test \"JavaScript/test/**/*.test.js\"",
+    "test:ts": "node --test \"TypeScript/test/**/*.test.ts\"",
+    "typecheck": "tsc -p TypeScript",
+    "test": "npm run test:js && npm run typecheck && npm run test:ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
