@@ -7,6 +7,13 @@ once in plain modern JavaScript and once in TypeScript.
 It is a port of my [Java implementation](https://github.com/Badrri-Narayanan/JavaDesignPatterns): the examples,
 output and validation rules are the same, so the three versions can be read side by side.
 
+**Beyond the 23:** [docs/beyond-gang-of-four.md](docs/beyond-gang-of-four.md) is a guide to the patterns you
+are likely to meet next. It covers JavaScript-specific patterns (module, mixin, middleware, event emitter, React
+hooks), more object-oriented and enterprise patterns (Null Object, Dependency Injection, Repository, Unit of
+Work), architecture (MVC/MVVM, Hexagonal, Clean, CQRS, Event Sourcing), async and distributed-systems
+patterns (AbortController, retry with backoff, Circuit Breaker, Saga, Outbox), functional patterns and
+anti-patterns. Each one has a TypeScript example and links to the GoF patterns here that it builds on.
+
 ## Running
 
 Requires Node.js 24 or later. There are no runtime dependencies; TypeScript is used only for type checking,
